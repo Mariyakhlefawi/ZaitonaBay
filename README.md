@@ -42,7 +42,7 @@ This project was developed as Phase 2 of the Web Development university project.
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/zaitunay-bay.git
+git clone https://github.com/Mariyakhlefawi/ZaitonaBay
 ```
 
 ## 2. Open the project folder
@@ -74,28 +74,32 @@ http://localhost:3000
 # Screenshots of the UI
 
 ## Home Page
-\screenshots\Home.png
+![Home page](screenshots/Home.png)
 
 ## About Page
 
-(Add screenshot here)
-
+![About page](screenshots/about1.png)
+![About page](screenshots/about2.png)
+![About page](screenshots/about3.png)
 ## Restaurants Page
 
-(Add screenshot here)
+![Restaurants page](screenshots/Restaurants1.png)
+![Restaurants page](screenshots/Restaurants2.png)
 
 ## Hotels Page
 
-(Add screenshot here)
+![Hotels page](screenshots/Hotel1.png)
+![Hotels page](screenshots/Hotel2.png)
 
 ## Tourist Attractions Page
 
-(Add screenshot here)
-
+![Tourist page](screenshots/Tourist1.png)
+![Tourist page](screenshots/Tourist2.png)
 ## Contact Page
 
-(Add screenshot here)
 
+![Contact page](screenshots/Contact1.png)
+![Contact page](screenshots/Contact2.png)
 ---
 
 # Author
