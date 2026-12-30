@@ -12,7 +12,7 @@ function Hotels() {
     const fetchHotels = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/places/category/hotel"
+          "https://zaitonabay-production.up.railway.app/api/places/category/hotel"
         );
 
         if (!response.ok) {

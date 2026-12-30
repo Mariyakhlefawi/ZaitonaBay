@@ -12,7 +12,7 @@ function Tourist() {
     const fetchPlaces = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/places/category/tourist"
+          "https://zaitonabay-production.up.railway.app/api/places/category/tourist"
         );
 
         if (!response.ok) {

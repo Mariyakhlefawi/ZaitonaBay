@@ -12,7 +12,7 @@ function Restaurants() {
     const fetchRestaurants = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/places/category/restaurant"
+          "https://zaitonabay-production.up.railway.app/api/places/category/restaurant"
         );
 
         if (!response.ok) {
