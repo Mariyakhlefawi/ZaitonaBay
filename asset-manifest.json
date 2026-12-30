@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ZaitonaBay/static/css/main.a5557601.css",
+    "main.js": "/ZaitonaBay/static/js/main.35b53780.js",
+    "index.html": "/ZaitonaBay/index.html",
+    "main.a5557601.css.map": "/ZaitonaBay/static/css/main.a5557601.css.map",
+    "main.35b53780.js.map": "/ZaitonaBay/static/js/main.35b53780.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5557601.css",
+    "static/js/main.35b53780.js"
+  ]
+}
