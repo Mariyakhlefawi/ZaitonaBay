@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from "react";
-
+import { Link, useNavigate } from "react-router-dom";
 const API_URL = "https://zaitonabay-production.up.railway.app/api";
 
 function AdminDashboard() {
@@ -10,7 +10,7 @@ function AdminDashboard() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [editingId, setEditingId] = useState(null);
-
+  const navigate = useNavigate();
   const [form, setForm] = useState({
     name: "",
     description: "",
@@ -141,7 +141,7 @@ function AdminDashboard() {
   const handleLogout = () => {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
-    window.location.href = "/login";
+    navigate("/login");
   };
 
   if (!token || user?.role !== "admin") {
@@ -149,7 +149,7 @@ function AdminDashboard() {
       <div style={styles.accessDenied}>
         <h2>Access Denied</h2>
         <p>Only administrators can access this page.</p>
-        <a href="/login">Go to Login</a>
+       <Link to="/login">Go to Login</Link>
       </div>
     );
   }

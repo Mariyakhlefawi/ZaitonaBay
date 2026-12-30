@@ -35,7 +35,7 @@ function Tourist() {
     <div className="bg-white text-[#222]">
       <section
         className="relative min-h-[75vh] bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/image/touristhomepage.png')" }}
+       style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/image/touristhomepage.png)` }}
       >
         <div className="absolute inset-0 bg-black/25"></div>
 
@@ -79,9 +79,9 @@ function Tourist() {
             className="m-5 w-[300px] overflow-hidden rounded-lg border border-black/10 bg-white/90 p-5 text-center shadow-[0_0_10px_rgb(8,1,1)]"
           >
             <img
-              src={place.image || "/image/tourist1.png"}
-              alt={place.name}
-              className="mx-auto h-[200px] w-[250px] rounded-lg object-cover max-sm:w-full"
+            src={`${process.env.PUBLIC_URL}${place.image || "/image/tourist1.png"}`}
+            alt={place.name}
+            className="mx-auto h-[200px] w-[250px] rounded-lg object-cover max-sm:w-full"
             />
 
             <div className="p-3 text-center">

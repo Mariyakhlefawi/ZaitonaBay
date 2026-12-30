@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 function Navbar() {
   return (
     <header className="relative z-10 flex items-center justify-between px-12 py-6 max-lg:flex-col max-lg:gap-5 max-lg:px-8">
-      <img src="/image/LGG.svg" alt="Logo" className="w-[65px] max-sm:w-[50px]" />
+      <img src={`${process.env.PUBLIC_URL}/image/LGG.svg`} alt="Logo" className="w-[65px] max-sm:w-[50px]" />
 
       <nav>
         <ul className="flex flex-wrap gap-8 max-lg:justify-center max-sm:flex-col max-sm:items-center max-sm:gap-3">

@@ -9,7 +9,7 @@ function About() {
       {/* Hero Section */}
       <section
         className="relative min-h-[75vh] bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/image/heroabout.png')" }}
+        style={{ backgroundImage: "`url(${process.env.PUBLIC_URL}/image/heroabout.png)`" }}
       >
         <div className="absolute inset-0 bg-black/35"></div>
 
@@ -34,7 +34,7 @@ function About() {
       <section className="flex flex-wrap items-center justify-center gap-10 px-[8%] py-12">
         <div>
           <img
-            src="/image/about1.png"
+            src="`${process.env.PUBLIC_URL}/image/about1.png`"
             alt="Zaitunay Bay view"
             className="w-full max-w-[400px] rounded-lg shadow-lg"
           />
@@ -62,7 +62,7 @@ function About() {
       <section className="flex flex-row-reverse flex-wrap items-center justify-center gap-10 px-[8%] py-12">
         <div>
           <img
-            src="/image/about2.png"
+            src="`${process.env.PUBLIC_URL}/image/about2.png`"
             alt="Tourists at Zaitunay Bay"
             className="w-full max-w-[400px] rounded-lg shadow-lg"
           />
@@ -100,7 +100,7 @@ function About() {
             className="relative h-[180px] w-[180px] overflow-hidden rounded-full shadow-lg transition hover:scale-105 max-sm:h-[150px] max-sm:w-[150px]"
           >
             <img
-              src="/image/hotelabout.png"
+              src="`${process.env.PUBLIC_URL}/image/hotelabout.png`"
               alt="Hotels"
               className="h-full w-full object-cover"
             />
@@ -114,7 +114,7 @@ function About() {
             className="relative h-[180px] w-[180px] overflow-hidden rounded-full shadow-lg transition hover:scale-105 max-sm:h-[150px] max-sm:w-[150px]"
           >
             <img
-              src="/image/restabout.jpg"
+              src="`${process.env.PUBLIC_URL}/image/restabout.jpg`"
               alt="Restaurants"
               className="h-full w-full object-cover"
             />
@@ -128,7 +128,7 @@ function About() {
             className="relative h-[180px] w-[180px] overflow-hidden rounded-full shadow-lg transition hover:scale-105 max-sm:h-[150px] max-sm:w-[150px]"
           >
             <img
-              src="/image/touristabout.png"
+              src="`${process.env.PUBLIC_URL}/image/touristabout.png`"
               alt="Tourist Attractions"
               className="h-full w-full object-cover"
             />

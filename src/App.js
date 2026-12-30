@@ -13,7 +13,7 @@ import Signup from "./pages/Signup";
 
 function App() {
   return (
-    <BrowserRouter>
+   <BrowserRouter basename="/ZaitonaBay">
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />

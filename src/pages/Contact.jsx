@@ -66,7 +66,7 @@ function Contact() {
     <div className="bg-[#f5f5f5] text-[#222]">
       <section
         className="relative min-h-[75vh] bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/image/contactus.jpg')" }}
+        style={{ backgroundImage: "`url(${process.env.PUBLIC_URL}/image/contactus.jpg)`" }}
       >
         <div className="absolute inset-0 bg-black/30"></div>
 

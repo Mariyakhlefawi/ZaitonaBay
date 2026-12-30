@@ -35,7 +35,7 @@ function Restaurants() {
     <div className="bg-[#f5f5f5] text-[#222]">
       <section
         className="relative min-h-screen bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/image/herores.png')" }}
+        style={{ backgroundImage: `url(${process.env.PUBLIC_URL}/image/herores.png)` }}
       >
         <div className="absolute inset-0 bg-black/30"></div>
 
@@ -78,11 +78,11 @@ function Restaurants() {
             key={restaurant.id}
             className="w-[30%] min-w-[280px] overflow-hidden rounded-lg bg-white shadow-lg max-md:w-[45%] max-sm:w-full"
           >
-            <img
-              src={restaurant.image || "/image/res1.jpg"}
-              alt={restaurant.name}
-              className="h-[220px] w-full object-cover max-sm:h-[200px]"
-            />
+           <img
+          src={`${process.env.PUBLIC_URL}${restaurant.image || "/image/res1.jpg"}`}
+          alt={restaurant.name}
+          className="h-[220px] w-full object-cover max-sm:h-[200px]"
+          />
 
             <div className="p-4 text-center">
               <h2 className="mb-3 text-2xl font-bold max-sm:text-xl">
